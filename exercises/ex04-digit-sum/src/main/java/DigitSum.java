@@ -1,3 +1,5 @@
+import static java.lang.Math.abs;
+
 /**
  * Exercise (Chapter 1: Introduction to Java) — while loops and integer
  * arithmetic.
@@ -21,7 +23,11 @@ public class DigitSum {
      * @return the sum of its decimal digits
      */
     public static int digitSum(int n) {
-        // TODO: complete
-        return 0;
+        String str = Integer.toString(abs(n));
+        int value = 0;
+        for (int i = 0; i < str.length(); i++) {
+            value += Character.getNumericValue(str.charAt(i));
+        }
+        return value;
     }
 }
